@@ -3,12 +3,14 @@
 > Guía independiente de mochilas escolares ergonómicas en España, centrada en cuidar la espalda del niño. Analizamos por reparto de peso, peso en vacío, capacidad y edad, a partir de datos publicados y sin probar los productos. Web informativa (no sustituye a un profesional). Nos financiamos con el Programa de Afiliados de Amazon.
 
 ## Comparativas por necesidad
-- [Primaria (6-10 años)](https://mochilaergonomica.es/mochila-ergonomica-primaria/)
-- [Instituto/ESO (con portátil)](https://mochilaergonomica.es/mochila-ergonomica-instituto/)
-- [Las más ligeras en vacío](https://mochilaergonomica.es/mochila-ergonomica-ligera/)
+- [Mochila para primero de primaria: medidas y cuál comprar](https://mochilaergonomica.es/mochila-ergonomica-infantil/)
+- [Primaria, de 3.º a 6.º](https://mochilaergonomica.es/mochila-ergonomica-primaria/)
+- [Instituto y ESO: cuatro modelos de Satch, Deuter Cotogy y Coocazoo MATE](https://mochilaergonomica.es/mochila-ergonomica-instituto/)
+- [Con ruedas: peso, medidas y si el carro se quita](https://mochilaergonomica.es/mochila-ergonomica-con-ruedas/)
+- [Carro para mochila escolar: comprobador de medidas](https://mochilaergonomica.es/carro-para-mochila-escolar/)
+- [Ligeras: peso de cada modelo vacío](https://mochilaergonomica.es/mochila-ergonomica-ligera/)
+- [Mochilas Totto: cuál elegir según el curso](https://mochilaergonomica.es/mochilas-totto/)
 - [Económicas: qué se puede esperar](https://mochilaergonomica.es/mochila-ergonomica-barata/)
-- [Con ruedas (carro): cuándo compensa](https://mochilaergonomica.es/mochila-ergonomica-con-ruedas/)
-- [Primaria baja (6-8 años)](https://mochilaergonomica.es/mochila-ergonomica-infantil/)
 
 ## Análisis de modelos
 - [Deuter Ypsilon](https://mochilaergonomica.es/reviews/deuter-ypsilon/): nota 5/5. Sin existencias encontradas en diciembre de 2026, fuera del ranking.
@@ -17,11 +19,13 @@
 - [Belmil Classy](https://mochilaergonomica.es/reviews/belmil-classy/): nota 4/5.
 - [Coocazoo MATE](https://mochilaergonomica.es/reviews/coocazoo-mate/): nota 4/5.
 - [Deuter OneTwo](https://mochilaergonomica.es/reviews/deuter-onetwo/): nota 4/5. Sin existencias encontradas en diciembre de 2026, fuera del ranking.
-- [Milan con respaldo acolchado (ficha genérica)](https://mochilaergonomica.es/reviews/milan-respaldo-ergonomico/): sin nota.
+- [Deuter Cotogy](https://mochilaergonomica.es/reviews/deuter-cotogy/): nota 4/5.
+- [Ergobag cubo light](https://mochilaergonomica.es/reviews/ergobag-cubo-light/): nota 4/5.
+- [Milan clásica 22 L](https://mochilaergonomica.es/reviews/milan-respaldo-ergonomico/): nota 3,5/5. Sencilla, no ergonómica.
 - [Mochila escolar con ruedas (ficha genérica, varias marcas)](https://mochilaergonomica.es/reviews/mochila-ruedas-ergonomica/): sin nota.
-- [Step by Step 2in1 / Space](https://mochilaergonomica.es/reviews/step-by-step-primaria/): nota 4/5.
-- [Totto morral escolar ergonómico (ficha genérica)](https://mochilaergonomica.es/reviews/totto-morral-ergonomico/): sin nota.
-- [Eastpak Padded Pak'r](https://mochilaergonomica.es/reviews/eastpak-padded-comparativa/): nota 3/5.
+- [Step by Step Space](https://mochilaergonomica.es/reviews/step-by-step-primaria/): nota 4/5.
+- [¿Las mochilas Totto son ergonómicas? (ficha genérica)](https://mochilaergonomica.es/reviews/totto-morral-ergonomico/): sin nota.
+- [Eastpak Padded Pak'r](https://mochilaergonomica.es/reviews/eastpak-padded-comparativa/): nota 3/5. No es ergonómica.
 
 ## Artículos y guías
 - [Mochila del cole para regalar en Reyes: cuál elegir](https://mochilaergonomica.es/articulos/mochila-regalo-reyes/)
@@ -32,7 +36,7 @@
 - [Satch o Ergobag: cuál comprar según la edad de tu hijo](https://mochilaergonomica.es/articulos/satch-o-ergobag-cual-comprar/)
 - [Cuándo comprar la mochila del colegio para acertar y ahorrar](https://mochilaergonomica.es/articulos/cuando-comprar-mochila-colegio/)
 - [Satch vs Deuter para el instituto: cuál aguanta más carga](https://mochilaergonomica.es/articulos/satch-vs-deuter-instituto/)
-- [Qué mochila elegir para empezar el cole a los 3 años](https://mochilaergonomica.es/articulos/mochila-para-empezar-el-cole-3-anos/)
+- [Mochila para niño de 3 años: medidas, peso y qué mirar](https://mochilaergonomica.es/articulos/mochila-para-empezar-el-cole-3-anos/)
 - [Por qué una Eastpak no es ergonómica (y cuándo da igual)](https://mochilaergonomica.es/articulos/por-que-eastpak-no-es-ergonomica/)
 - [Mochila ergonómica o normal: ¿merece la pena pagar más?](https://mochilaergonomica.es/articulos/mochila-ergonomica-o-normal-merece-la-pena/)
 - [Cuántos litros debe tener la mochila según la edad](https://mochilaergonomica.es/articulos/cuantos-litros-mochila-segun-edad/)
@@ -47,7 +51,9 @@
 - [Quiénes somos y cómo analizamos](https://mochilaergonomica.es/quienes-somos/)
 
 ## Datos clave
-- Fichas: 11 (6 modelos en el ranking, 3 fichas genéricas y 2 sin existencias) · Artículos: 14
+- Fichas: 13 (7 modelos ergonómicos en el ranking, 2 sencillos que no lo son, 2 fichas genéricas y 2 sin existencias) · Artículos: 14
+- Modelos de los que solo damos datos en tablas, con enlace a su fuente: 15
+- Carros comparados: 4
 - Revisado: 23 de diciembre de 2026
 - Independiente: ninguna marca paga por aparecer.
 - Monetización: Programa de Afiliados de Amazon (enlaces rel="sponsored"), sin coste extra para el lector.
