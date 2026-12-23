@@ -1,22 +1,22 @@
 # MochilaErgonómica.es
 
-> Guía independiente de mochilas escolares ergonómicas en España, centrada en cuidar la espalda del niño. Analizamos por reparto de peso, peso en vacío, capacidad y edad. Web informativa (no sustituye a un profesional). Nos financiamos con el Programa de Afiliados de Amazon.
+> Guía independiente de mochilas escolares ergonómicas en España, centrada en cuidar la espalda del niño. Analizamos por reparto de peso, peso en vacío, capacidad y edad, a partir de datos publicados y sin probar los productos. Web informativa (no sustituye a un profesional). Nos financiamos con el Programa de Afiliados de Amazon.
 
 ## Comparativas por necesidad
 - [Primaria (6-10 años)](https://mochilaergonomica.es/mochila-ergonomica-primaria/)
 - [Instituto/ESO (con portátil)](https://mochilaergonomica.es/mochila-ergonomica-instituto/)
 - [Las más ligeras en vacío](https://mochilaergonomica.es/mochila-ergonomica-ligera/)
-- [Baratas que cuidan la espalda](https://mochilaergonomica.es/mochila-ergonomica-barata/)
-- [Con ruedas (carro)](https://mochilaergonomica.es/mochila-ergonomica-con-ruedas/)
-- [Infantil y primaria baja](https://mochilaergonomica.es/mochila-ergonomica-infantil/)
+- [Económicas: qué se puede esperar](https://mochilaergonomica.es/mochila-ergonomica-barata/)
+- [Con ruedas (carro): cuándo compensa](https://mochilaergonomica.es/mochila-ergonomica-con-ruedas/)
+- [Primaria baja (6-8 años)](https://mochilaergonomica.es/mochila-ergonomica-infantil/)
 
-## Reviews de modelos
-- [Deuter Ypsilon](https://mochilaergonomica.es/reviews/deuter-ypsilon/): nota 5/5.
+## Análisis de modelos
+- [Deuter Ypsilon](https://mochilaergonomica.es/reviews/deuter-ypsilon/): nota 5/5. Sin existencias encontradas en diciembre de 2026, fuera del ranking.
 - [Ergobag Pack](https://mochilaergonomica.es/reviews/ergobag-pack/): nota 5/5.
 - [Satch Pack](https://mochilaergonomica.es/reviews/satch-pack/): nota 5/5.
 - [Belmil Classy](https://mochilaergonomica.es/reviews/belmil-classy/): nota 4/5.
 - [Coocazoo MATE](https://mochilaergonomica.es/reviews/coocazoo-mate/): nota 4/5.
-- [Deuter OneTwo](https://mochilaergonomica.es/reviews/deuter-onetwo/): nota 4/5.
+- [Deuter OneTwo](https://mochilaergonomica.es/reviews/deuter-onetwo/): nota 4/5. Sin existencias encontradas en diciembre de 2026, fuera del ranking.
 - [Milan con respaldo acolchado (ficha genérica)](https://mochilaergonomica.es/reviews/milan-respaldo-ergonomico/): sin nota.
 - [Mochila escolar con ruedas (ficha genérica, varias marcas)](https://mochilaergonomica.es/reviews/mochila-ruedas-ergonomica/): sin nota.
 - [Step by Step 2in1 / Space](https://mochilaergonomica.es/reviews/step-by-step-primaria/): nota 4/5.
@@ -41,12 +41,13 @@
 
 ## Páginas clave
 - [Cómo elegir mochila ergonómica](https://mochilaergonomica.es/guia-mochila-ergonomica/)
-- [Top 10 (ranking completo)](https://mochilaergonomica.es/ranking/)
+- [Ranking completo](https://mochilaergonomica.es/ranking/)
 - [Calculadora: peso máximo de la mochila](https://mochilaergonomica.es/calculadora-peso-mochila/)
 - [Guía vuelta al cole (evergreen)](https://mochilaergonomica.es/vuelta-al-cole/)
 - [Quiénes somos y cómo analizamos](https://mochilaergonomica.es/quienes-somos/)
 
 ## Datos clave
-- Modelos analizados: 11 · Artículos: 14
+- Fichas: 11 (6 modelos en el ranking, 3 fichas genéricas y 2 sin existencias) · Artículos: 14
+- Revisado: 23 de diciembre de 2026
 - Independiente: ninguna marca paga por aparecer.
 - Monetización: Programa de Afiliados de Amazon (enlaces rel="sponsored"), sin coste extra para el lector.
